@@ -2,7 +2,7 @@
 
 Landing page de um café e bistrô fictício, responsiva e com modo noturno, feita com Bootstrap 5 e um pouco de JavaScript.
 
-> Projeto desenvolvido durante os cursos de Bootstrap da Alura.
+> Projeto desenvolvido em maio de 2026, durante os cursos de Bootstrap da Alura.
 
 **Veja funcionando:** https://mariaglx.github.io/serenatto-landing-page/
 

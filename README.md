@@ -4,6 +4,8 @@ Landing page de um café e bistrô fictício, responsiva e com modo noturno, fei
 
 > Projeto desenvolvido durante os cursos de Bootstrap da Alura.
 
+**Veja funcionando:** https://mariaglx.github.io/serenatto-landing-page/
+
 | Desktop | Celular |
 | --- | --- |
 | ![Página no desktop](docs/desktop.png) | ![Página no celular](docs/mobile.png) |
